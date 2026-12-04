@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #49372f;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #f8e9dc;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #a85d62;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49372f;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c77c82;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 8%;
+    background-color: #fff2e9;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #bd777c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 25px;
+    display: block;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: #c77c82;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #a85d62;
+}
+
+/* FLAVORS SECTION */
+
+.flavors {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.flavors h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    margin-bottom: 35px;
+}
+
+.flavor-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.flavor-card {
+    background-color: #f8e9dc;
+    padding: 18px;
+    border-radius: 18px;
+    flex: 1 1 200px;
+    max-width: 260px;
+}
+
+.flavor-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 12px;
+}
+
+.flavor-card h3 {
+    color: #a85d62;
+    margin-bottom: 8px;
+}
+
+/* QUOTE SECTION */
+
+.quote {
+    background-color: #f4dce0;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.quote p {
+    font-size: 28px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.quote span {
+    font-weight: bold;
+    color: #a85d62;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin: 65px 8%;
+    padding: 35px;
+    background-color: #f8e9dc;
+    border-radius: 18px;
+}
+
+.cta h2 {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #49372f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        margin: auto;
+    }
+
+    .cta {
+        flex-direction: column;
+        text-align: center;
+    }
+}
